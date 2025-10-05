@@ -1,0 +1,72 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 40px auto;
+  max-width: 800px;
+  padding: 20px;
+  background: #f3f6fa;
+  color: #333;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h2, h3 {
+  color: #007acc;
+}
+
+button {
+  padding: 10px 20px;
+  background-color: #007acc;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #005fa3;
+}
+
+input[type="text"], input[type="file"] {
+  padding: 8px;
+  margin: 10px 0;
+  width: 100%;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+#recordList {
+  margin-top: 20px;
+  padding: 10px;
+  background: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+#recordList a {
+  display: block;
+  color: #007acc;
+  text-decoration: none;
+  margin-bottom: 5px;
+}
+
+#recordList a:hover {
+  text-decoration: underline;
+}
+
+#doctorDropdown {
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+#grantBtn {
+  width: auto;
+}
+.link-button {
+  font-weight: bold;
+  text-decoration: none;
+  color: #007bff;
+}
+.link-button:hover {
+  text-decoration: underline;
+}

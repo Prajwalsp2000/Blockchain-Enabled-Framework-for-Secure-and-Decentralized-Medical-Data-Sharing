@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Blockchain Medical Data Sharing</title>
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- Load ethers.js (must be before app.js) -->
+  <script src="https://cdn.jsdelivr.net/npm/ethers@5.7.2/dist/ethers.umd.min.js"></script>
+</head>
+<body>
+  <h2>Medical Data Sharing (Blockchain + IPFS)</h2>
+
+  <!-- Connect Button -->
+  <button id="connectButton"> Connect MetaMask</button>
+  <p id="walletAddress">Not connected</p>
+
+  <div style="text-align: right; margin-top: 10px;">
+    <a href="doctor.html" style="font-weight: bold; text-decoration: none;"> Doctor Portal</a>
+  </div>
+  <hr>
+
+  <!-- Upload Report -->
+  <h3>Upload Medical Report</h3>
+  <input type="file" id="fileInput" />
+  <input type="text" id="fileName" placeholder="Enter file name" />
+  <button id="uploadBtn">Upload</button>
+  <p id="uploadStatus"></p>
+
+  <hr>
+
+  <!-- Grant Access -->
+  <h3>Grant Access to Doctor</h3>
+  <!--  Change input to dropdown -->
+  <select id="doctorDropdown"></select>
+  <button id="grantBtn">Grant Access</button>
+
+  <hr>
+
+
+  <!-- Load your app logic -->
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Doctor Portal - Medical Data Sharing</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/ethers@5.7.2/dist/ethers.umd.min.js"></script>
+</head>
+<body>
+  <h2>Doctor Portal</h2>
+
+  <button id="connectButton"> Connect MetaMask</button>
+  <p id="walletAddress">Not connected</p>
+
+  <hr>
+
+  <h3>View Patient Records</h3>
+  <input type="text" id="patientAddress" placeholder="Enter Patient Address">
+  <button id="viewBtn">View Records</button>
+
+  <div id="recordList"></div>
+
+  <script src="doctor.js"></script>
+</body>
+</html>
